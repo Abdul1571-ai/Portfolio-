@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullahi | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+
+<header>
+  <nav>
+    <h2 class="logo">Abdullahi</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="toggle" onclick="toggleTheme()">🌙</button>
+  </nav>
+</header>
+
+<section id="home" class="hero animate">
+  <h1>Hi, I'm <span>Abdullahi</span></h1>
+  <p>A Creative Web Developer</p>
+  <div class="buttons">
+    <button onclick="scrollToContact()">Hire Me</button>
+    <a href="cv.pdf" download class="cv">Download CV</a>
+  </div>
+</section>
+
+<section id="about" class="section animate">
+  <h2>About Me</h2>
+  <p>I build modern, responsive and user‑friendly web applications using HTML, CSS, JavaScript and PHP.</p>
+</section>
+
+<section id="skills" class="section dark animate">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+  </div>
+</section>
+
+<section id="projects" class="section animate">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">Online Tailoring Management System</div>
+    <div class="card">Weather App</div>
+    <div class="card">School Management System</div>
+    <div class="card">Password Management System</div>
+  </div>
+</section>
+
+<section id="contact" class="section dark animate">
+  <h2>Contact Me</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name" />
+    <input type="email" id="email" placeholder="Your Email" />
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="status"></p>
+</section>
+
+<footer>
+  <p>© 2025 Abdullahi Muhammad Khalil</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
